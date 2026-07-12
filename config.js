@@ -20,7 +20,7 @@ global.paircode = "NEROAUTO"
 global.owner = ["6285175463174"] // ganti dengan nomor owner
 global.web = "https://m.shirokode.web.id"
 global.prefix = ["!", ".", ","]
-global.premium = ["62xxx"] // gausah diganti, ga dipake
+global.premium = ["6285175463174"] // gausah diganti, ga dipake
 global.appConfig = {
     antispam: {
         status: true, // true = aktif, false = nonaktif
